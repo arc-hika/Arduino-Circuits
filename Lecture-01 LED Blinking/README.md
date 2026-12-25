@@ -1,9 +1,8 @@
 # Lecture 01
 
 ## Circuit Diagram
-
-![Circuit Diagram](Circuit.png)
+[Circuit Diagram](t1_blink_led.png)
 
 ## Arduino Code
 
-[View Arduino Code](Code.ino)
+[View Arduino Code](t1_blink_led.ino)

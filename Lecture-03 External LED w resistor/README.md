@@ -2,8 +2,8 @@
 
 ## Circuit Diagram
 
-![Circuit Diagram](Circuit.png)
+![Circuit Diagram](t3_simple_led.png)
 
 ## Arduino Code
 
-[View Arduino Code](Code.ino)
+[View Arduino Code](t3_simple_led.ino)
